@@ -7,5 +7,7 @@ Indirizzo da usare nei messaggi: `https://castellanza-tool.github.io/video/<cart
 | Cartella | Video |
 |---|---|
 | stagione-teatrale/ | https://youtube.com/shorts/7fLpBmn0mgU |
+| mai-bandiera-bianca/ | https://youtube.com/shorts/GrYVUJ7rcTI |
+| cer-come-partecipare/ | https://youtu.be/BwUasmyuL7M |
 
 Per un nuovo video: copiare una cartella esistente, cambiare nome, sostituire `anteprima.jpg` e, in `index.html`, titolo, descrizione, indirizzo della cartella e link YouTube (tre volte). Se un'anteprima è già stata letta da WhatsApp con contenuti vecchi, aggiungere `?v=2` in fondo all'indirizzo.
